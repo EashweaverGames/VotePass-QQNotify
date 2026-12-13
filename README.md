@@ -14,11 +14,11 @@
 
 ## 项目依赖
 
-关于开发过程中使用的所有依赖项，请移步 [Dependencies](https://github.com/ArtformGames/VotePass-QQNotify/network/dependencies) 。
+关于开发过程中使用的所有依赖项，请移步 [Dependencies](https://github.com/EashweaverGames/VotePass-QQNotify/network/dependencies) 。
 
 ### 插件依赖
 
-- **[必须]** 插件主体基于 [VotePass-Lobby](https://github.com/ArtformGames/VotePass/) 开发。
+- **[必须]** 插件主体基于 [VotePass-Lobby](https://github.com/EashweaverGames/VotePass/) 开发。
 - **[推荐]** 变量部分基于 [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) 开发。
 
 ## 指令
@@ -58,7 +58,7 @@
 
 [![bStats](https://bstats.org/signatures/bukkit/VotePass-QQNotify.svg)](https://bstats.org/plugin/bukkit/VotePass-QQNotify/22889)
 
-[![Alt](https://repobeats.axiom.co/api/embed/46f7c94970f9ff9dd305cdbedec40c0eef682cb1.svg "Analytics")](https://github.com/ArtformGames/VotePass-QQNotify/pulse)
+[![Alt](https://repobeats.axiom.co/api/embed/46f7c94970f9ff9dd305cdbedec40c0eef682cb1.svg "Analytics")](https://github.com/EashweaverGames/VotePass-QQNotify/pulse)
 
 ## 开源协议
 
@@ -86,11 +86,11 @@
 
 ## 支持与致谢
 
-本项目由 [Artfrom Games](https://github.com/ArtformGames/) 团队提供长期支持与维护。
+本项目由 [Eashweaver Games](https://github.com/EashweaverGames/) 团队提供长期支持与维护。
 
-<img src="https://raw.githubusercontent.com/ArtformGames/.github/master/logo/logo_full.svg" width="317px" height="117px" alt="ArtformGames">
+<img src="https://raw.githubusercontent.com/EashweaverGames/.github/master/logo/logo_full.svg" width="317px" height="117px" alt="EashweaverGames">
 
 Many thanks to Jetbrains for kindly providing a license for us to work on this and other open-source projects.
 
-[![](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg)](https://www.jetbrains.com/?from=https://github.com/ArtformGames/VotePass-QQNotify)
+[![](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg)](https://www.jetbrains.com/?from=https://github.com/EashweaverGames/VotePass-QQNotify)
 

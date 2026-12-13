@@ -1,6 +1,15 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended"
+    "github>EashweaverGames/.github:renovate-maven"
+  ],
+  "packageRules": [
+    {
+      "description": "The plugin uses the MineConfiguration 2.x configuration API.",
+      "matchPackageNames": [
+        "cc.carm.lib:mineconfiguration-bukkit"
+      ],
+      "allowedVersions": "/^2\\./"
+    }
   ]
 }

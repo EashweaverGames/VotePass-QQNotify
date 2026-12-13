@@ -1,4 +1,4 @@
-package com.artformgames.plugin.votepass.addon.qqnotify.conf;
+package com.eashweaver.plugin.votepass.addon.qqnotify.conf;
 
 import cc.carm.lib.configuration.core.Configuration;
 import cc.carm.lib.mineconfiguration.bukkit.value.ConfiguredMessageList;

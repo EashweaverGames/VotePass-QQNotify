@@ -1,13 +1,13 @@
-package com.artformgames.plugin.votepass.addon.qqnotify;
+package com.eashweaver.plugin.votepass.addon.qqnotify;
 
 import cc.carm.lib.easyplugin.EasyPlugin;
 import cc.carm.lib.easyplugin.i18n.EasyPluginMessageProvider;
 import cc.carm.lib.easyplugin.updatechecker.GHUpdateChecker;
 import cc.carm.lib.mineconfiguration.bukkit.MineConfiguration;
-import com.artformgames.plugin.votepass.addon.qqnotify.command.AdminCommands;
-import com.artformgames.plugin.votepass.addon.qqnotify.conf.PluginConfig;
-import com.artformgames.plugin.votepass.addon.qqnotify.conf.PluginMessages;
-import com.artformgames.plugin.votepass.addon.qqnotify.listener.RequestListener;
+import com.eashweaver.plugin.votepass.addon.qqnotify.command.AdminCommands;
+import com.eashweaver.plugin.votepass.addon.qqnotify.conf.PluginConfig;
+import com.eashweaver.plugin.votepass.addon.qqnotify.conf.PluginMessages;
+import com.eashweaver.plugin.votepass.addon.qqnotify.listener.RequestListener;
 import org.bstats.bukkit.Metrics;
 
 public class Main extends EasyPlugin {

@@ -15,8 +15,20 @@ jobs:
         uses: actions/setup-java@v6
         with:
           java-version: '18'
-          distribution: 'adopt'
+          distribution: 'temurin'
           cache: maven
+
+      # Build the renamed API from the matching source revision before its first package release.
+      - name: Check out VotePass 1.5.0
+        uses: actions/checkout@v7
+        with:
+          repository: EashweaverGames/VotePass
+          ref: 5dcbc53c4da647b78dc1ed88d1e17dbb4d05f993
+          path: .upstream/VotePass
+          persist-credentials: false
+
+      - name: Install votepass-lobby-api
+        run: mvn -B -ntp -f .upstream/VotePass/pom.xml -pl :votepass-lobby-api -am install -DskipTests
 
       - name: "Package"
         run: mvn -B package --file pom.xml

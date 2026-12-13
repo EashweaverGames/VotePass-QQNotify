@@ -1,10 +1,10 @@
-package com.artformgames.plugin.votepass.addon.qqnotify.listener;
+package com.eashweaver.plugin.votepass.addon.qqnotify.listener;
 
-import com.artformgames.plugin.votepass.addon.qqnotify.conf.PluginConfig;
-import com.artformgames.plugin.votepass.addon.qqnotify.manager.BotHandler;
-import com.artformgames.plugin.votepass.lobby.VotePassLobbyAPI;
-import com.artformgames.plugin.votepass.lobby.api.data.server.ServerSettings;
-import com.artformgames.plugin.votepass.lobby.api.event.RequestCreatedEvent;
+import com.eashweaver.plugin.votepass.addon.qqnotify.conf.PluginConfig;
+import com.eashweaver.plugin.votepass.addon.qqnotify.manager.BotHandler;
+import com.eashweaver.plugin.votepass.lobby.VotePassLobbyAPI;
+import com.eashweaver.plugin.votepass.lobby.api.data.server.ServerSettings;
+import com.eashweaver.plugin.votepass.lobby.api.event.RequestCreatedEvent;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 

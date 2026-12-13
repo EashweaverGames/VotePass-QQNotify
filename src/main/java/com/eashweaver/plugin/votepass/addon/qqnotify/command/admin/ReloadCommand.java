@@ -1,9 +1,9 @@
-package com.artformgames.plugin.votepass.addon.qqnotify.command.admin;
+package com.eashweaver.plugin.votepass.addon.qqnotify.command.admin;
 
 import cc.carm.lib.easyplugin.command.SubCommand;
-import com.artformgames.plugin.votepass.addon.qqnotify.Main;
-import com.artformgames.plugin.votepass.addon.qqnotify.command.AdminCommands;
-import com.artformgames.plugin.votepass.addon.qqnotify.conf.PluginMessages;
+import com.eashweaver.plugin.votepass.addon.qqnotify.Main;
+import com.eashweaver.plugin.votepass.addon.qqnotify.command.AdminCommands;
+import com.eashweaver.plugin.votepass.addon.qqnotify.conf.PluginMessages;
 import org.bukkit.command.CommandSender;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.jetbrains.annotations.NotNull;

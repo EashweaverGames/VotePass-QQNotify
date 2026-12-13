@@ -1,7 +1,7 @@
-package com.artformgames.plugin.votepass.addon.qqnotify.manager;
+package com.eashweaver.plugin.votepass.addon.qqnotify.manager;
 
-import com.artformgames.plugin.votepass.addon.qqnotify.Main;
-import com.artformgames.plugin.votepass.addon.qqnotify.conf.PluginConfig;
+import com.eashweaver.plugin.votepass.addon.qqnotify.Main;
+import com.eashweaver.plugin.votepass.addon.qqnotify.conf.PluginConfig;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
 import com.google.gson.JsonObject;
